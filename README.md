@@ -1,4 +1,4 @@
-TemplateProject
+ArchTech_ABTester
 
 A cross-platform C++20 / CMake project template for Windows and macOS.
 
@@ -41,7 +41,7 @@ Features
 
 Folder Structure
 
-TemplateProject/
+ArchTech_ABTester/
 │
 ├── .vscode/
 │   ├── settings.json
@@ -222,7 +222,7 @@ cmake --build --preset macos-arm64-debug
 
 Run
 
-./build/macos-arm64-debug/TemplateProject
+./build/macos-arm64-debug/ArchTech_ABTester
 
 ⸻
 
@@ -277,7 +277,7 @@ python3 scripts/init_project.py TestProject --keep-remote
 
 Revert:
 
-python3 scripts/init_project.py TemplateProject \
+python3 scripts/init_project.py ArchTech_ABTester \
     --from-name TestProject \
     --keep-remote
 

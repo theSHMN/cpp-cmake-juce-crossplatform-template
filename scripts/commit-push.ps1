@@ -20,7 +20,7 @@ try
     Push-Location $projectRoot
 
     Write-Host ""
-    Write-Host "TemplateProject Git Commit and Push"
+    Write-Host "ArchTech_ABTester Git Commit and Push"
     Write-Host "Commit message: $Message"
     Write-Host ""
 

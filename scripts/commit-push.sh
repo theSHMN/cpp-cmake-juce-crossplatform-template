@@ -23,7 +23,7 @@ cd "$PROJECT_ROOT"
 
 echo ""
 
-echo "TemplateProject Git Commit and Push"
+echo "ArchTech_ABTester Git Commit and Push"
 
 echo "Commit message: $MESSAGE"
 
