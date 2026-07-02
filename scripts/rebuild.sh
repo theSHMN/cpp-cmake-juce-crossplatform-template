@@ -13,11 +13,11 @@ PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 
 BUILD_DIRECTORY="$PROJECT_ROOT/build/macos-arm64-$(echo "$CONFIGURATION" | tr '[:upper:]' '[:lower:]')"
 
-EXECUTABLE_NAME="ArchTech_ABTester"
+EXECUTABLE_NAME="TemplateProject"
 
 echo ""
 
-echo "ArchTech_ABTester Clean Build"
+echo "TemplateProject Clean Build"
 
 echo "Configuration: $CONFIGURATION"
 
@@ -67,7 +67,7 @@ echo "$EXECUTABLE_PATH"
 
 echo ""
 
-read -p "Run ArchTech_ABTester now? [Y/N] " ANSWER
+read -p "Run TemplateProject now? [Y/N] " ANSWER
 
 if [[ "$ANSWER" =~ ^[Yy]$ ]]; then
 

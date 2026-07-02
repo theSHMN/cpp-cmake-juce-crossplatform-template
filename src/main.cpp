@@ -2,6 +2,6 @@
 
 int main()
 {
-    std::cout << "ArchTech_ABTester running." << std::endl;
+    std::cout << "TemplateProject running." << std::endl;
     return 0;
 }

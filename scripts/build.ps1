@@ -9,14 +9,14 @@ $scriptDirectory = $PSScriptRoot
 $projectRoot = Split-Path -Parent $scriptDirectory
 $configurationLower = $Configuration.ToLower()
 $preset = "windows-msvc-$configurationLower"
-$executableName = "ArchTech_ABTester.exe"
+$executableName = "TemplateProject.exe"
 
 try
 {
     Push-Location $projectRoot
 
     Write-Host ""
-    Write-Host "ArchTech_ABTester Incremental Build"
+    Write-Host "TemplateProject Incremental Build"
     Write-Host "Configuration: $Configuration"
     Write-Host "Preset:        $preset"
     Write-Host ""
@@ -48,7 +48,7 @@ try
     Write-Host $executable.FullName
     Write-Host ""
 
-    $answer = Read-Host "Run ArchTech_ABTester now? [Y/N]"
+    $answer = Read-Host "Run TemplateProject now? [Y/N]"
 
     if ($answer -match "^[Yy]")
     {
