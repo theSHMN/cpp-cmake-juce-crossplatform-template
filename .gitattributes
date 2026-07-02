@@ -1,0 +1,19 @@
+* text=auto
+
+*.cpp text
+*.h text
+*.hpp text
+*.c text
+*.cmake text
+*.json text
+*.md text
+*.sh text eol=lf
+*.ps1 text eol=crlf
+CMakeLists.txt text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.mp3 binary
+*.flac binary
